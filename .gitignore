@@ -1,0 +1,12 @@
+.env
+.env.*
+*.pem
+*.key
+*.onnx
+*.pt
+*.task
+*.zip
+user_data/
+__pycache__/
+.venv/
+Thumbs.db
