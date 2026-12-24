@@ -124,10 +124,6 @@ letterbox and display coordinate transforms, IoU) with its 8 tests (they pass: `
 reading only; it depends on private config files). The core selection, calibration and
 recognition logic is not published.
 
-## Screenshots
-
-See [`screenshots/`](screenshots/) (test data only).
-
 ## Licences of third-party components
 
 The project uses third-party models and libraries under their own licences, including
